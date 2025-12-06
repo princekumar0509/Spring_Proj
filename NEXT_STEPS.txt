@@ -1,0 +1,68 @@
+✅ MongoDB is Running Successfully!
+
+NOW DO THIS:
+
+========================================
+Step 1: Press 'q' to exit the MongoDB status view
+========================================
+
+========================================
+Step 2: Start the Application
+========================================
+
+Run this command:
+
+./gradlew bootRun
+
+
+Wait for this message:
+"Started DemoApplication in X.XXX seconds"
+
+This will take 10-30 seconds on first run.
+
+KEEP THIS TERMINAL OPEN!
+
+
+========================================
+Step 3: Open a NEW Terminal (After Step 2)
+========================================
+
+Press: Ctrl+Shift+T
+
+Or open a new terminal window.
+
+Then run:
+
+cd "/home/prince-kumar/Downloads/demo (2)/demo"
+./test-api.sh
+
+
+This will test everything automatically!
+
+========================================
+Expected Result:
+========================================
+
+You should see:
+
+✓ PASSED: User registration successful
+✓ PASSED: Driver registration successful
+✓ PASSED: User login successful
+✓ PASSED: Ride creation successful
+✓ PASSED: View user rides successful
+✓ PASSED: View pending rides successful
+✓ PASSED: Accept ride successful
+✓ PASSED: Complete ride successful
+✓ PASSED: Validation error handling works
+✓ PASSED: Authorization control works
+
+Tests Passed: 11
+Tests Failed: 0
+
+✓ All tests passed! Your application is working correctly!
+
+========================================
+
+If you see this, your application is 100% CORRECT! 🎉
+
+========================================
