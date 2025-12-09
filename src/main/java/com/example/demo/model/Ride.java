@@ -6,7 +6,8 @@ import lombok.NoArgsConstructor;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-import java.util.Date;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 @Data
 @NoArgsConstructor
@@ -25,7 +26,13 @@ public class Ride {
 
     private String dropLocation;
 
-    private String status;        // REQUESTED, ACCEPTED, COMPLETED
+    private String status;        // REQUESTED, ACCEPTED, COMPLETED, CANCELLED
 
-    private Date createdAt;
+    private LocalDateTime createdAt;
+
+    private LocalDate createdDate;  // For date-based queries
+
+    private Double distanceKm;      // Distance in kilometers
+
+    private Double fareAmount;      // Fare amount
 }
